@@ -1,0 +1,5 @@
+CREATE TABLE produtos(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    codigo_produto VARCHAR(100) NOT NULL,
+    descricao VARCHAR NOT NULL
+)
